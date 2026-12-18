@@ -181,3 +181,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero-text h1{margin-top:22px}
 @media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:34px}.portrait{max-width:340px;aspect-ratio:4/4.6}}
 @media(prefers-reduced-motion:reduce){.portrait img{transition:none}}
+.card .go .gh{color:var(--muted,#9aa3b2)}
