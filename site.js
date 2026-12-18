@@ -15,7 +15,21 @@
       c.classList.toggle('hide', !show);
       if (show) c.classList.add('in');
     });
+    fitGrid();
   }));
+
+  // A lone card on the last row spans the full width instead of leaving a gap
+  function fitGrid() {
+    const g = document.querySelector('.grid'); if (!g) return;
+    const cards = [...g.querySelectorAll('.card')];
+    cards.forEach(c => c.classList.remove('wide'));
+    if (getComputedStyle(g).display !== 'grid') return;
+    const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length;
+    const vis = cards.filter(c => !c.classList.contains('hide'));
+    if (cols > 1 && vis.length % cols === 1) vis[vis.length - 1].classList.add('wide');
+  }
+  fitGrid();
+  addEventListener('resize', fitGrid, { passive: true });
 
 /* Contact form: GitHub Pages has no form backend, so the form opens the visitor's email app with the message filled in. */
 (function () {
