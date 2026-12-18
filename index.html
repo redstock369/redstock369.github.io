@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fernando Mesía Martín — AI Solutions Engineer</title>
+<meta name="description" content="Fernando Mesía Martín builds multi-agent LLM applications with safety and evaluation built in, and brings 20+ years of B2B sales. Spanish, English, French. Remote from Serbia.">
+<meta property="og:title" content="Fernando Mesía Martín — AI Solutions Engineer">
+<meta property="og:description" content="Multi-agent LLM systems, voice AI, AI security and compliance tooling, plus 20 years of selling technology to real businesses.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://redstock369.github.io/img/og.jpg">
+<meta property="og:image:alt" content="Portrait of Fernando Mesía Martín">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://redstock369.github.io/">
+<link rel="alternate" hreflang="es" href="https://redstock369.github.io/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">fernando<b>.</b>mesía</a>
+  <div class="links">
+    <a href="#flagship">Case study</a><a href="#projects">Projects</a><a href="#how">How I build</a><a href="#skills">Skills</a><a href="#resume">Resume</a>
+  </div>
+  <div class="navr"><a class="lang" href="/es/" hreflang="es" lang="es" title="Versión en español">Español</a><a class="navcta" href="#contact">Get in touch</a></div>
+</div></nav>
+
+<header class="hero wrap" id="top">
+  <div class="hero-grid">
+  <figure class="portrait"><img src="/img/fernando.webp" width="760" height="1149" alt="Fernando Mesía Martín, black-and-white portrait, seated in a dark suit and looking towards the camera." fetchpriority="high" decoding="async"></figure>
+  <div class="hero-text">
+  <span class="status"><span class="dot"></span>Open to remote roles · Based in Serbia · EU citizen</span>
+  <h1>I build AI agents <em>people can trust</em>, and I can sell them.</h1>
+  <p class="lead">I design multi-agent LLM applications with safety, review and evaluation built in, from the backend to the Android app. Before that I spent 20+ years selling technology and services to real businesses. I work in Spanish, English and French.</p>
+  <div class="ctas">
+    <a class="btn gold" href="#flagship">See the flagship project →</a>
+    <a class="btn" href="/cv.pdf" download>Download CV</a>
+    <a class="btn" href="https://github.com/redstock369" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  </div>
+  </div>
+  <div class="facts reveal">
+    <div class="fact"><div class="n">10+</div><div class="l">AI and automation projects built</div></div>
+    <div class="fact"><div class="n">12</div><div class="l">specialised agents in one coaching system</div></div>
+    <div class="fact"><div class="n">20+ yrs</div><div class="l">B2B sales and client relations</div></div>
+    <div class="fact"><div class="n">3</div><div class="l">working languages: ES · EN · FR</div></div>
+  </div>
+</header>
+
+<!-- ============================================================ FLAGSHIP -->
+<section id="flagship"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">01 · Flagship case study</span><h2>Ari — a multi-agent AI coach</h2></div></div>
+  <div class="flag">
+    <div class="story reveal">
+      <p>Ari is a coaching service run by a team of AI agents. The person talks to one coach, <b>Eco</b>. Behind Eco, an internal panel of specialised agents reads the case, agrees a plan, and briefs Eco before and during each session.</p>
+      <p>It started as a 28-day programme for changing harmful habits and grew into <b>Ari Coach</b>, an open-ended coach that works in four-week seasons. The person picks an area (relationships, character, habits, purpose or emotions), and Eco teaches one idea per session without preaching.</p>
+      <p>The hard part was not getting the model to talk. It was making the system <b>safe by design</b>. Risk detection runs in a layer the model cannot switch off. Every outgoing message passes deterministic rules, and two independent reviewer agents check it whenever risk is raised. Anything the agents "learn" waits for human approval.</p>
+      <div class="kpis">
+        <div class="kpi"><b>241</b><span>automated tests</span></div>
+        <div class="kpi"><b>12</b><span>evaluation cases</span></div>
+        <div class="kpi"><b>3</b><span>channels: web, Telegram, voice</span></div>
+      </div>
+      <div class="chips">
+        <span class="chip">Claude API</span><span class="chip">Multi-agent orchestration</span><span class="chip">Prompt caching</span><span class="chip">Prompt-injection defence</span><span class="chip">LLM evals</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Telegram bot</span><span class="chip">Speech (STT/TTS)</span><span class="chip">Kotlin · Android</span><span class="chip">Netlify</span>
+      </div>
+      <div class="ctas" style="margin-top:26px">
+        <a class="btn gold" href="https://redstock369.github.io/ari-coach-demo/?lang=en" target="_blank" rel="noopener">Open the demo</a>
+        <a class="btn" href="/ari-3d/?lang=en">See the agents at work in 3D</a>
+        <a class="btn" href="#contact">Code walkthrough on request</a>
+      </div>
+      <p class="note">Status: working prototype. The test suite and evaluations run against a simulated model; real-model evaluation is the next step. The code is in a private repository, and I'm happy to walk you through it.</p>
+    </div>
+
+    <div class="diagram reveal" aria-label="How a message flows through Ari">
+      <div class="t">How one message flows through the system</div>
+      <div class="step"><div class="ico">01</div><div><h4>Input defence</h4><p>Strips hidden Unicode and fake internal markers, and flags attempts to rewrite the agents' instructions.</p></div></div>
+      <div class="step safe"><div class="ico">!</div><div><h4>Safety layer: patterns + classifier</h4><p>Independent of the coach model. A crisis signal skips the conversation and shows local helplines.</p></div></div>
+      <div class="step brain"><div class="ico">◇</div><div><h4>Internal panel briefs the coach</h4><p>Agents read the case in two rounds and share signals on a common board.</p>
+        <div class="agents"><span>Monitor</span><span>Functional analyst</span><span>History</span><span>Values</span><span>Risk</span><span>Strategist</span><span>Archivist</span></div></div></div>
+      <div class="step"><div class="ico">E</div><div><h4>Eco, the coach</h4><p>Listens first, then teaches one idea with an example and a small challenge. Stable context is cached to cut cost.</p></div></div>
+      <div class="step safe"><div class="ico">2×</div><div><h4>Rules + dual review</h4><p>Deterministic rules on every reply. When risk is raised, two independent reviewers must pass it; otherwise it's rewritten or replaced with a safe message.</p></div></div>
+      <div class="step out"><div class="ico">→</div><div><h4>Reply, notes and the case file</h4><p>The archivist updates the case map, a verdict closes each week, and human supervisors see every flag.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================ PROJECTS -->
+<section id="projects"><div class="wrap">
+  <div class="head">
+    <div><span class="eyebrow">02 · Projects</span><h2>Selected work</h2></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="on" data-f="all">All</button>
+      <button data-f="agents">Agents &amp; LLM apps</button>
+      <button data-f="mobile">Mobile</button>
+      <button data-f="security">Security &amp; compliance</button>
+      <button data-f="data">Data &amp; research</button>
+      <button data-f="business">Business</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <article class="card reveal" data-c="agents mobile">
+      <div class="top"><span class="cat">LLM app · Voice · Android</span><span class="badge live">Working</span></div>
+      <h3>Profe Srpski — AI Serbian tutor</h3>
+      <p>A personal Serbian teacher on Telegram and in its own Android app, powered by Claude.</p>
+      <ul>
+        <li>Structured JSON replies: the answer plus new vocabulary, saved per learner for review</li>
+        <li>Adapts to level and alphabet (Latin or Cyrillic)</li>
+        <li>Voice notes in, spoken replies out; tested on a real device</li>
+        <li>The app and the Telegram bot share one learner history through a small API</li>
+      </ul>
+      <div class="chips"><span class="chip">Claude API</span><span class="chip">Python</span><span class="chip">Telegram</span><span class="chip">Kotlin · Compose</span><span class="chip">TTS</span></div>
+      <div class="go"><span class="na">Private code · demo on request</span></div>
+    </article>
+
+    <article class="card reveal" data-c="agents">
+      <div class="top"><span class="cat">LLM app · Voice</span><span class="badge">Open source</span></div>
+      <h3>Serbian AI Tutor v2</h3>
+      <p>An earlier, cloud-ready version of the tutor, built around cost and reliability.</p>
+      <ul>
+        <li>Compact "learning memory" (~2 KB per student) instead of full chat history: ~60% fewer tokens per lesson</li>
+        <li>Groq in the cloud with a local Ollama (Llama 3.1) fallback</li>
+        <li>Google Cloud speech-to-text and text-to-speech behind swappable interfaces</li>
+        <li>Docker, PostgreSQL, Redis, and CI/CD with automatic rollback</li>
+      </ul>
+      <div class="chips"><span class="chip">Groq</span><span class="chip">Ollama</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span></div>
+      <div class="go"><a href="https://github.com/redstock369/serbian-tutor-v2" target="_blank" rel="noopener">View repository →</a></div>
+    </article>
+
+    <article class="card reveal" data-c="mobile agents">
+      <div class="top"><span class="cat">Android · Geolocation</span><span class="badge proto">Prototype</span></div>
+      <h3>Ari Guardian — companion app</h3>
+      <p>A native Android companion to the Ari coach that helps people avoid places that trigger old habits.</p>
+      <ul>
+        <li>Finds bars, betting shops and similar venues nearby from OpenStreetMap, free and without an API key</li>
+        <li>Geofences with a 5-minute dwell alert, worded as a supportive nudge from the coach</li>
+        <li>Chats with Eco, and keeps an on-device safety check for crisis messages</li>
+        <li>An offline 3D "personal world" that reflects the user's real progress</li>
+      </ul>
+      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Geofencing</span><span class="chip">Three.js</span></div>
+      <div class="go"><span class="na">Private code · demo on request</span></div>
+    </article>
+
+    <article class="card reveal" data-c="data">
+      <div class="top"><span class="cat">Data · Trading research</span><span class="badge">Research</span></div>
+      <h3>Aurum Pulse — honest gold-trading assistant</h3>
+      <p>The brief was a profitable 2-minute gold strategy. The data said no, and the product says so.</p>
+      <ul>
+        <li>Tested a year of 1-minute XAU/USD data: no indicator beat trading costs at short horizons</li>
+        <li>Walk-forward and random-entry tests before any setup can be marked "validated"</li>
+        <li>The default call is "wait"; position sizes and stops come from volatility, at 1% risk</li>
+        <li>FastAPI backend with live prices, plus desktop and web front ends</li>
+      </ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Backtesting</span><span class="chip">FastAPI</span><span class="chip">React</span></div>
+      <div class="go"><span class="na">Private code · write-up on request</span></div>
+    </article>
+
+    <article class="card reveal" data-c="security">
+      <div class="top"><span class="cat">Automation · Privacy</span><span class="badge proto">In development</span></div>
+      <h3>ERASE//OPS</h3>
+      <p>A Python engine and web app that automates GDPR and CCPA data-deletion requests to data brokers on behalf of clients.</p>
+      <ul>
+        <li>Audits each client's exposure across brokers, for many clients</li>
+        <li>Generates legal request letters and tracks response deadlines</li>
+        <li>Signed PDF reports with legal analysis (GDPR Art. 15/17/19, LOPD, CCPA, Serbian ZZPL)</li>
+      </ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">GDPR</span><span class="chip">PDF generation</span></div>
+      <div class="go"><span class="na">Demo on request</span></div>
+    </article>
+
+    <article class="card reveal" data-c="security">
+      <div class="top"><span class="cat">Cybersecurity · Compliance</span><span class="badge proto">Prototype</span></div>
+      <h3>Cybershield</h3>
+      <p>A compliance and penetration-testing toolkit for Serbia's Law on Information Security (91/2025) and the EU NIS2 directive.</p>
+      <ul>
+        <li>Classifies operators under Article 6 automatically</li>
+        <li>Five-phase PTES methodology, 7 checklists, 30+ testing tools</li>
+        <li>Generates reports, compliance timelines and remediation roadmaps</li>
+      </ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">PTES</span><span class="chip">NIS2</span></div>
+      <div class="go"><a href="https://cybershield-serbia.netlify.app" target="_blank" rel="noopener">Visit site →</a></div>
+    </article>
+
+    <article class="card reveal" data-c="agents security business">
+      <div class="top"><span class="cat">AI + OSINT</span><span class="badge live">Active service</span></div>
+      <h3>AI-augmented due diligence</h3>
+      <p>Corporate intelligence reports produced with multi-expert AI prompt chains, then checked and signed off by a human analyst.</p>
+      <ul>
+        <li>Each step of the chain plays a different expert: legal, financial, reputational</li>
+        <li>OSINT research and executive profiling</li>
+        <li>For Spanish-speaking and Balkan investors</li>
+      </ul>
+      <div class="chips"><span class="chip">Prompt engineering</span><span class="chip">OSINT</span><span class="chip">Research</span></div>
+      <div class="go"><a href="https://fmci-group.netlify.app" target="_blank" rel="noopener">FMCI Group →</a></div>
+    </article>
+
+    <article class="card reveal" data-c="data">
+      <div class="top"><span class="cat">Interactive · 3D web</span><span class="badge live">Live</span></div>
+      <h3>The Living Room</h3>
+      <p>An interactive 3D drama that runs in the browser, with voiced characters using the browser's own speech engine.</p>
+      <ul>
+        <li>Single-file Three.js scene, no build step</li>
+        <li>Hosted free on GitHub Pages</li>
+      </ul>
+      <div class="chips"><span class="chip">Three.js</span><span class="chip">Web Speech API</span></div>
+      <div class="go"><a href="https://redstock369.github.io/the-living-room/" target="_blank" rel="noopener">Open →</a><a href="https://github.com/redstock369/the-living-room" target="_blank" rel="noopener">Code →</a></div>
+    </article>
+
+    <article class="card reveal" data-c="security">
+      <div class="top"><span class="cat">Tooling · Rust</span><span class="badge">Open source</span></div>
+      <h3>iskralabs remote support</h3>
+      <p>A rebranded, bilingual (English/Serbian) build of the open-source RustDesk remote-desktop tool.</p>
+      <ul>
+        <li>Windows build produced automatically by GitHub Actions</li>
+        <li>Plan to move to a self-hosted relay server</li>
+      </ul>
+      <div class="chips"><span class="chip">Rust</span><span class="chip">GitHub Actions</span><span class="chip">AGPL-3.0</span></div>
+      <div class="go"><a href="https://github.com/redstock369/iskralabs" target="_blank" rel="noopener">View repository →</a></div>
+    </article>
+
+    <article class="card reveal" data-c="business">
+      <div class="top"><span class="cat">AI sales</span><span class="badge">Commercial</span></div>
+      <h3>AI solutions for tourism</h3>
+      <p>Sold AI software to hotels and tourism businesses for Telic Corporation, Belgrade (2024–2025).</p>
+      <ul>
+        <li>Prospecting, demos and follow-up with non-technical buyers</li>
+      </ul>
+      <div class="chips"><span class="chip">Solution selling</span><span class="chip">B2B</span><span class="chip">Hospitality</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============================================================ HOW I BUILD -->
+<section id="how"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">03 · How I build</span><h2>Four rules I don't bend</h2></div></div>
+  <div class="prin">
+    <div class="pr reveal"><span class="k">01</span><h3>Safety doesn't depend on the model</h3><p>Critical checks run in deterministic code beside the LLM, so a clever prompt can't talk the system out of them.</p></div>
+    <div class="pr reveal"><span class="k">02</span><h3>Evaluate before you trust</h3><p>Fictional test cases with pass/fail judges and repeat runs for consistency, run before any change ships.</p></div>
+    <div class="pr reveal"><span class="k">03</span><h3>Honest beats confident</h3><p>If the data doesn't support a feature, the product says so. Aurum Pulse ships "wait", not a made-up signal.</p></div>
+    <div class="pr reveal"><span class="k">04</span><h3>Cost is a feature</h3><p>Prompt caching, compact memories instead of full transcripts, and the smallest model that does the job.</p></div>
+  </div>
+</div></section>
+
+<!-- ============================================================ SKILLS -->
+<section id="skills"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">04 · Skills</span><h2>What I can do today</h2></div>
+    <p class="lead" style="max-width:46ch;font-size:16px">Ranked honestly, so you know what I can do on day one and what I'm building toward.</p></div>
+  <div class="skills">
+    <div class="sk reveal l3">
+      <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Built and shipped</div>
+      <p>Used in projects that run end to end.</p>
+      <ul>
+        <li>Multi-agent orchestration <small>Ari</small></li>
+        <li>Prompt engineering &amp; system prompts <small>all</small></li>
+        <li>Claude, Groq &amp; local LLMs (Ollama) <small>Ari · tutors</small></li>
+        <li>LLM safety: guard layers, injection defence <small>Ari</small></li>
+        <li>Python · FastAPI · SQLite · PostgreSQL <small>all</small></li>
+        <li>Telegram bots, speech-to-text &amp; text-to-speech <small>tutors · Ari</small></li>
+        <li>Solution selling &amp; client discovery <small>20+ yrs</small></li>
+      </ul>
+    </div>
+    <div class="sk reveal l2">
+      <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Working knowledge</div>
+      <p>Built with it, still deepening.</p>
+      <ul>
+        <li>LLM evaluation (test cases, LLM judges) <small>Ari</small></li>
+        <li>Prompt caching &amp; token cost control <small>Ari · tutor v2</small></li>
+        <li>Android: Kotlin &amp; Jetpack Compose <small>3 apps</small></li>
+        <li>Docker · GitHub Actions CI/CD <small>tutor v2 · iskralabs</small></li>
+        <li>Backtesting &amp; walk-forward testing <small>Aurum Pulse</small></li>
+        <li>OSINT · PTES · GDPR / NIS2 <small>FMCI · Cybershield</small></li>
+        <li>Networking (Cisco CCNA/CCNP) · Linux <small>certified</small></li>
+      </ul>
+    </div>
+    <div class="sk reveal l1">
+      <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Next on my roadmap</div>
+      <p>The skills I am adding next.</p>
+      <ul>
+        <li>RAG: embeddings &amp; vector search <small>next</small></li>
+        <li>Tool use &amp; MCP servers <small>next</small></li>
+        <li>Cloud deployment of agent backends <small>next</small></li>
+        <li>LLM observability &amp; tracing <small>next</small></li>
+        <li>TypeScript &amp; React <small>next</small></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================ RESUME -->
+<section id="resume"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">05 · Resume</span><h2>Experience</h2></div>
+    <a class="btn" href="/cv.pdf" download>Download full CV (PDF)</a></div>
+  <div class="cv">
+    <div class="reveal">
+      <div class="job"><div class="d">Dec 2026</div><div><h4>B2B Sales Agent (Spanish) <span>· trivago · remote</span></h4><p>Sold trivago's hotel products to hotels in Spain by outbound calls, targeting 90 calls a day. Qualified leads, handled objections and logged every contact in the CRM.</p></div></div>
+      <div class="job"><div class="d">Oct – Nov 2026</div><div><h4>Customer Support Assistant (Spanish) <span>· Pandora, via Adecco / Speakit · remote</span></h4><p>Supported Spanish-speaking customers of a global jewellery brand by phone, chat and email: orders, returns and product questions, within service targets.</p></div></div>
+      <div class="job"><div class="d">May – Oct 2026</div><div><h4>Customer Service Representative (Spanish) <span>· Transcom, Beko Europe campaign · Belgrade, hybrid</span></h4><p>Troubleshooting, warranty and repair bookings for Beko home-appliance customers in Spain; met quality and handling-time targets.</p></div></div>
+      <div class="job"><div class="d">Feb – Jul 2026</div><div><h4>Research Assistant <span>· Asociación Guardianes de la Inocencia · remote</span></h4><p>Researched open sources and wrote structured reports for the association's investigations.</p></div></div>
+      <div class="job"><div class="d">2024 – 2025</div><div><h4>Sales, AI solutions for tourism <span>· Telic Corporation, Belgrade</span></h4><p>Sold AI software to hotels and tourism businesses: prospecting, demos and follow-up.</p></div></div>
+      <div class="job"><div class="d">Ongoing</div><div><h4>Founder <span>· FMCI Group · Serbia / Spain</span></h4><p>Due diligence reports, feasibility studies and business plans for investors and companies.</p></div></div>
+      <div class="job"><div class="d">2003 – 2024</div><div><h4>Insurance Broker <span>· Marbetexsa / G. Baylin, Marbella</span></h4><p>Built and managed a private and business client portfolio for 20 years: prospecting, advice, closing, renewals and claims support.</p></div></div>
+      <div class="job"><div class="d">2002 – 2024</div><div><h4>Trainer <span>· Formación FMM, Marbella</span></h4><p>Training in new technologies.</p></div></div>
+      <div class="job"><div class="d">2007 – 2016</div><div><h4>Earlier sales &amp; PR roles</h4><p>PR and events, Grupo Trocadero (2012–2016) · Real estate, Engel &amp; Völkers (2012) · Sales, ASSYCE Group (2010–2012) · Energy sales, C3M and Euroassets Energía (2010–2011) · Sales, Life Italia, Milan (2007–2008).</p></div></div>
+    </div>
+    <div class="side reveal">
+      <div class="blk"><h3>Education</h3>
+        <div>MBA in Information Technology<small>Universidad Alfonso X El Sabio, Madrid · 1997 – 2002</small></div>
+        <div>Cybersecurity<small>ANTJPI, Madrid · 2015</small></div>
+        <div>Photography<small>IDEP, Barcelona · 2002 – 2003</small></div>
+      </div>
+      <div class="blk"><h3>Certifications</h3>
+        <div>Cisco CCNA &amp; CCNP</div>
+              </div>
+      <div class="blk"><h3>Languages</h3>
+        <div>Spanish<small>Native</small></div>
+        <div>English<small>Fluent (C1)</small></div>
+        <div>French<small>Working level</small></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============================================================ CONTACT -->
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div class="reveal">
+      <span class="eyebrow">06 · Contact</span>
+      <h2 style="margin-top:14px">Let's work together</h2>
+      <p class="lead" style="margin-top:16px">I'm looking for remote roles where AI meets customers. I'm also available for freelance AI automation and due-diligence projects.</p>
+      <div class="roles">
+        <span class="chip">AI solutions engineer</span><span class="chip">Solutions consultant</span><span class="chip">AI customer success</span><span class="chip">Spanish-market AI sales</span><span class="chip">AI training &amp; evaluation</span>
+      </div>
+      <div class="cl">
+        <a href="mailto:fmesia@gmail.com">fmesia@gmail.com <span>email</span></a>
+        <a href="https://www.linkedin.com/in/fernando-mesia-martin-162b25b7/" target="_blank" rel="noopener">LinkedIn <span>profile</span></a>
+        <a href="https://github.com/redstock369" target="_blank" rel="noopener">github.com/redstock369 <span>code</span></a>
+        <a href="https://fmci-group.netlify.app" target="_blank" rel="noopener">FMCI Group <span>company</span></a>
+      </div>
+    </div>
+    <form class="reveal" name="contact" id="contact-form" data-to="fmesia@gmail.com" data-subject="Portfolio contact">
+      <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+      <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
+      <input type="text" name="company" placeholder="Company (optional)" autocomplete="organization">
+      <textarea name="message" placeholder="What role or project do you have in mind?" required></textarea>
+      <button class="btn gold" type="submit" style="justify-content:center">Send message</button>
+      <p class="form-note" style="font-size:.85rem;opacity:.7;margin:0">Opens your email app with the message ready to send.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Fernando Mesía Martín</span>
+  <span>Hand-built, hosted on GitHub Pages</span>
+</div></footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
