@@ -244,3 +244,8 @@ section{padding:clamp(56px,9vh,88px) 0}
   .cv,.contact,.flag{gap:28px}
   .sk li{flex-wrap:wrap}
 }
+
+/* three-language switch */
+.navr .lang+.lang{margin-left:-2px}
+@media(max-width:640px){.navr{gap:6px}}
+@media(max-width:380px){.lang{padding:6px 9px;font-size:12px}}
