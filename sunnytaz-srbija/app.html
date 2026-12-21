@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radni prostor | SunnyTaz Srbija — za knjigovođe</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/qrcode.js"></script>
+</head>
+<body>
+<div class="top"><button id="menu" aria-label="Meni">☰</button><b>SunnyTaz Srbija</b></div>
+<div class="layout">
+  <nav id="side">
+    <div class="logo"><i></i><div>SunnyTaz Srbija<small>Radni prostor knjigovođe</small></div></div>
+    <a data-r="">Kontrolna tabla</a>
+    <a data-r="klijenti">Klijenti</a>
+    <a data-r="rokovi">Poreski kalendar</a>
+    <a data-r="zadaci">Radni zadaci</a>
+    <a data-r="naplata">Fakturisanje klijentima</a>
+    <a data-r="kalkulator">Kalkulator zarade</a>
+    <div class="grp">Klijent</div>
+    <select id="firmSel" aria-label="Izbor klijenta"></select>
+    <div id="firmNav">
+      <a data-r="f:pregled">Pregled</a>
+      <a data-r="f:fakture">Fakture i ponude</a>
+      <a data-r="f:kupci">Kupci</a>
+      <a data-r="f:troskovi">Ulazni računi / troškovi</a>
+      <a data-r="f:banka">Banka (izvodi)</a>
+      <a data-r="f:knjige">Knjige (KPO, KIR/KUF)</a>
+      <a data-r="f:pdv">PDV</a>
+      <a data-r="f:porezi">Poreski pregled</a>
+      <a data-r="f:zarade">Zarade</a>
+      <a data-r="f:zatvaranje">Zatvaranje meseca</a>
+      <a data-r="f:firma">Podaci o klijentu</a>
+    </div>
+    <div class="grp">Sistem</div>
+    <label class="sm muted" style="margin:0 8px">Poslovna godina</label>
+    <select id="yearSel"><option value="2026">2026</option><option value="2027">2027</option></select>
+    <a data-r="izvoz">Centar za izvoz</a>
+    <a data-r="podesavanja">Podešavanja agencije</a>
+    <a href="index.html">O aplikaciji</a>
+    <div class="ver">SunnyTaz Srbija v0.1 · podaci ostaju u ovom pregledaču</div>
+  </nav>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+<script src="assets/core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

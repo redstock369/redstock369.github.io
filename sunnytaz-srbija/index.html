@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SunnyTaz Srbija — radni prostor za knjigovođe i računovodstvene agencije</title>
+<meta name="description" content="Svi klijenti na jednom mestu: paušalci, preduzetnici i d.o.o. Fakture sa NBS IPS QR kodom, XML za SEF, KPO knjiga, PDV, zarade, poreski kalendar i zatvaranje meseca.">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+.land{max-width:1080px;margin:0 auto;padding:28px 22px}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.hero2{padding:64px 0 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero2 h1{font-size:42px;line-height:1.1;margin-bottom:16px}.hero2 p{font-size:17px;color:var(--mut)}
+.mock{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 20px 50px #b4530f22}
+.mock .row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1ede8;font-size:13px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}
+.feat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}.feat b{display:block;margin-bottom:6px}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+footer{color:var(--mut);font-size:12px;padding:30px 0;border-top:1px solid var(--line);margin-top:40px}
+@media(max-width:800px){.hero2,.feats,.who{grid-template-columns:1fr}.hero2 h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="land">
+  <div class="nav"><div class="logo"><i></i><div>SunnyTaz Srbija<small>za knjigovođe</small></div></div><a class="btn" href="app.html">Otvori radni prostor</a></div>
+  <section class="hero2">
+    <div>
+      <h1>Svi vaši klijenti, svi rokovi — na jednom ekranu.</h1>
+      <p>Radni prostor za knjigovođe i računovodstvene agencije u Srbiji. Paušalci, preduzetnici koji vode knjige i d.o.o. firme: fakture, ulazni računi, izvodi, KPO, PDV, zarade i mesečno zatvaranje — za svakog klijenta posebno, sa zajedničkim poreskim kalendarom.</p>
+      <div class="actions" style="margin-top:22px"><a class="btn" href="app.html">Počnite besplatno</a><a class="btn ghost" href="#funkcije">Funkcije</a></div>
+    </div>
+    <div class="mock">
+      <b>Rokovi ove nedelje</b>
+      <div class="row"><span>10.01. · Pekara d.o.o.</span><span>Evidencija PDV u SEF</span></div>
+      <div class="row"><span>15.01. · Marko PR</span><span>Paušal za 12/2026</span></div>
+      <div class="row"><span>15.01. · Pekara d.o.o.</span><span>PPPDV + POPDV Q4</span></div>
+      <div class="row"><span>15.01. · Studio Forma PR</span><span>Akontacija poreza</span></div>
+      <div class="row" style="border:0"><span class="pill warn">Marko PR</span><span>Paušal limit 84% od 6M</span></div>
+    </div>
+  </section>
+  <h2 id="funkcije">Napravljeno za srpske propise</h2>
+  <div class="feats">
+    <div class="feat"><b>Fakture po ZPDV</b>Faktura, predračun, ponuda, avansni račun, knjižno odobrenje. Napomena za čl. 33, devizne fakture po srednjem kursu NBS, dvojezično (SR/EN) za inostrane kupce.</div>
+    <div class="feat"><b>NBS IPS QR i model 97</b>QR kod za instant plaćanje na svakoj dinarskoj fakturi i automatski poziv na broj po modelu 97.</div>
+    <div class="feat"><b>XML za SEF</b>Izvoz fakture u UBL 2.1 formatu (srbdt:2022) za Sistem e-faktura, sa kategorijama PDV i šifrom PDV-RS-33 za paušalce.</div>
+    <div class="feat"><b>Provera PIB-a i računa</b>Kontrolna cifra PIB-a (MOD 11,10) i tekućeg računa (MOD 97) pri unosu.</div>
+    <div class="feat"><b>KPO, KIR/KUF, prihodi i rashodi</b>KPO knjiga se popunjava sama iz faktura. Izvoz u CSV za Excel.</div>
+    <div class="feat"><b>Limiti 6M i 8M</b>Upozorenje kada se paušalac približi limitu od 6.000.000 RSD ili PDV pragu od 8.000.000 RSD u 12 meseci.</div>
+    <div class="feat"><b>PDV priprema</b>Osnovice i PDV po stopama 20% i 10%, prethodni PDV i obaveza po periodu — spremno za POPDV/PPPDV.</div>
+    <div class="feat"><b>Zarade</b>Neto ↔ bruto sa parametrima za 2026. i 2027. (neoporezivi iznos, najniža i najviša osnovica), obračun po mesecu za PP OPO.</div>
+    <div class="feat"><b>Poreski kalendar i zatvaranje meseca</b>Rokovi svih klijenata, izvoz u kalendar (.ics), kontrolna lista po obliku poslovanja i praćenje napretka.</div>
+  </div>
+  <h2>Za koga</h2>
+  <div class="who">
+    <div class="feat"><b>Samostalni knjigovođe</b>Desetine paušalaca bez Excel tabela i podsetnika na papiru.</div>
+    <div class="feat"><b>Računovodstvene agencije</b>Zadaci po saradnicima, mesečne fakture za honorare, pregled ko kasni sa dokumentacijom.</div>
+    <div class="feat"><b>Preduzetnici</b>Isti alat za fakturisanje — a knjigovođa vidi sve što treba.</div>
+  </div>
+  <footer>SunnyTaz Srbija · Podaci se čuvaju lokalno u vašem pregledaču i ne šalju se na server. Obračuni su pomoćni alat i ne zamenjuju stručnu proveru i važeće propise.</footer>
+</div>
+</body>
+</html>
