@@ -27,7 +27,7 @@
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top">fernando<b>.</b>mesía</a>
   <div class="links">
-    <a href="#flagship">Caso destacado</a><a href="#projects">Proyectos</a><a href="#how">Cómo trabajo</a><a href="#skills">Habilidades</a><a href="#resume">Currículum</a>
+    <a href="#projects">Proyectos</a><a href="#how">Cómo trabajo</a><a href="#skills">Habilidades</a><a href="#resume">Currículum</a>
   </div>
   <div class="navr"><a class="lang" href="/" hreflang="en" lang="en" title="English version">English</a><a class="lang" href="/sr/" hreflang="sr" lang="sr-Latn" title="Verzija na srpskom">Srpski</a><a class="navcta" href="#contact">Contacto</a></div>
 </div></nav>
@@ -40,7 +40,7 @@
   <h1>Creo agentes de IA <em>fiables</em> y ayudo a las empresas a ponerlos a trabajar.</h1>
   <p class="lead">Diseño aplicaciones de IA con varios agentes, con la seguridad, la revisión y la evaluación integradas desde el principio, del servidor a la app de Android. Antes pasé más de 20 años vendiendo tecnología y servicios a empresas reales. Trabajo en español, inglés y francés.</p>
   <div class="ctas">
-    <a class="btn gold" href="#flagship">Ver el proyecto destacado →</a>
+    <a class="btn gold" href="#projects">Ver mis proyectos →</a>
     <a class="btn" href="/cv.pdf" download="Fernando_Mesia_Martin_CV_2026_EN.pdf">Descargar CV</a>
     <a class="btn" href="https://github.com/redstock369" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -48,53 +48,15 @@
   </div>
   <div class="facts reveal">
     <div class="fact"><div class="n">10+</div><div class="l">proyectos de IA y automatización</div></div>
-    <div class="fact"><div class="n">12</div><div class="l">agentes especializados en un mismo sistema de coaching</div></div>
     <div class="fact"><div class="n">20+ años</div><div class="l">de venta B2B y relación con clientes</div></div>
     <div class="fact"><div class="n">3</div><div class="l">idiomas de trabajo: ES · EN · FR</div></div>
   </div>
 </header>
 
-<!-- ============================================================ FLAGSHIP -->
-<section id="flagship"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">01 · Caso destacado</span><h2>Ari — un coach de IA con varios agentes</h2></div></div>
-  <div class="flag">
-    <div class="story reveal">
-      <p>Ari es un servicio de coaching que lleva un equipo de agentes de IA. La persona habla con una sola coach, <b>Eco</b>. Detrás, un panel interno de agentes especializados estudia el caso, acuerda un plan y orienta a Eco antes y durante cada sesión.</p>
-      <p>Empezó como un programa de 28 días para cambiar hábitos dañinos y creció hasta convertirse en <b>Ari Coach</b>, una coach sin fecha de fin que trabaja por temporadas de cuatro semanas. La persona elige un área (relaciones, carácter, hábitos, propósito o emociones) y Eco enseña una idea por sesión, sin sermonear.</p>
-      <p>Lo difícil no era que el modelo hablara, sino que el sistema fuera <b>seguro por diseño</b>. La detección de riesgo va en una capa que el modelo no puede desactivar. Cada mensaje que sale pasa unas reglas fijas, y cuando hay riesgo lo revisan dos agentes revisores independientes. Todo lo que los agentes «aprenden» espera la aprobación de una persona.</p>
-      <div class="kpis">
-        <div class="kpi"><b>241</b><span>pruebas automáticas</span></div>
-        <div class="kpi"><b>12</b><span>casos de evaluación</span></div>
-        <div class="kpi"><b>3</b><span>canales: web, Telegram y voz</span></div>
-      </div>
-      <div class="chips">
-        <span class="chip">Claude API</span><span class="chip">Orquestación de agentes</span><span class="chip">Caché de prompts</span><span class="chip">Defensa contra inyección de prompts</span><span class="chip">Evaluación de LLM</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Telegram bot</span><span class="chip">Voz (STT/TTS)</span><span class="chip">Kotlin · Android</span><span class="chip">Netlify</span>
-      </div>
-      <div class="ctas" style="margin-top:26px">
-        <a class="btn gold" href="https://redstock369.github.io/ari-coach-demo/?lang=es" target="_blank" rel="noopener">Abrir la demo</a>
-        <a class="btn" href="/ari-3d/?lang=es">Ver los agentes trabajando en 3D</a>
-        <a class="btn" href="#contact">Recorrido por el código a petición</a>
-      </div>
-      <p class="note">Estado: prototipo funcional. Las pruebas y las evaluaciones se ejecutan con un modelo simulado; el siguiente paso es evaluarlo con el modelo real. El código está en un repositorio privado y lo enseño con gusto.</p>
-    </div>
-
-    <div class="diagram reveal" aria-label="Cómo recorre Ari un mensaje">
-      <div class="t">Cómo recorre el sistema un mensaje</div>
-      <div class="step"><div class="ico">01</div><div><h4>Defensa de la entrada</h4><p>Quita caracteres Unicode ocultos y marcas internas falsas, y detecta los intentos de reescribir las instrucciones de los agentes.</p></div></div>
-      <div class="step safe"><div class="ico">!</div><div><h4>Capa de seguridad: patrones + clasificador</h4><p>Independiente del modelo de la coach. Una señal de crisis corta la conversación y muestra los teléfonos de ayuda del país.</p></div></div>
-      <div class="step brain"><div class="ico">◇</div><div><h4>El panel interno orienta a la coach</h4><p>Los agentes estudian el caso en dos rondas y comparten señales en un tablero común.</p>
-        <div class="agents"><span>Monitor</span><span>Analista funcional</span><span>Historia</span><span>Valores</span><span>Riesgo</span><span>Estratega</span><span>Archivista</span></div></div></div>
-      <div class="step"><div class="ico">E</div><div><h4>Eco, la coach</h4><p>Primero escucha; luego enseña una idea con un ejemplo y un reto pequeño. El contexto estable se guarda en caché para ahorrar coste.</p></div></div>
-      <div class="step safe"><div class="ico">2×</div><div><h4>Reglas + doble revisión</h4><p>Reglas fijas en cada respuesta. Si hay riesgo, dos revisores independientes deben aprobarla; si no, se reescribe o se sustituye por un mensaje seguro.</p></div></div>
-      <div class="step out"><div class="ico">→</div><div><h4>Respuesta, notas y expediente</h4><p>El archivista actualiza el mapa del caso, un veredicto cierra cada semana y las personas que supervisan ven cada alerta.</p></div></div>
-    </div>
-  </div>
-</div></section>
-
 <!-- ============================================================ PROJECTS -->
 <section id="projects"><div class="wrap">
   <div class="head">
-    <div><span class="eyebrow">02 · Proyectos</span><h2>Trabajos seleccionados</h2></div>
+    <div><span class="eyebrow">01 · Proyectos</span><h2>Trabajos seleccionados</h2></div>
     <div class="filters" role="group" aria-label="Filtrar proyectos">
       <button class="on" data-f="all">Todos</button>
       <button data-f="agents">Agentes y apps de IA</button>
@@ -133,20 +95,6 @@
       </ul>
       <div class="chips"><span class="chip">Groq</span><span class="chip">Ollama</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span></div>
       <div class="go"><span class="gh">En GitHub</span></div>
-    </article>
-
-    <article class="card reveal" data-c="mobile agents">
-      <div class="top"><span class="cat">Android · Geolocalización</span><span class="badge proto">Prototipo</span></div>
-      <h3>Ari Guardián — app de acompañamiento</h3>
-      <p>App nativa de Android que acompaña al coach Ari y ayuda a evitar los lugares que despiertan viejos hábitos.</p>
-      <ul>
-        <li>Localiza bares, casas de apuestas y locales parecidos cercanos con OpenStreetMap, gratis y sin clave de API</li>
-        <li>Geovallas con aviso tras 5 minutos de permanencia, redactado como un empujón amable de la coach</li>
-        <li>Chat con Eco y control de seguridad en el propio móvil para los mensajes de crisis</li>
-        <li>Un «mundo personal» en 3D sin conexión que refleja el progreso real de la persona</li>
-      </ul>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Geovallas</span><span class="chip">Three.js</span></div>
-      <div class="go"><span class="na">Código privado · demo a petición</span></div>
     </article>
 
     <article class="card reveal" data-c="data">
@@ -240,7 +188,7 @@
 
 <!-- ============================================================ HOW I BUILD -->
 <section id="how"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">03 · Cómo trabajo</span><h2>Cuatro reglas que no me salto</h2></div></div>
+  <div class="head"><div><span class="eyebrow">02 · Cómo trabajo</span><h2>Cuatro reglas que no me salto</h2></div></div>
   <div class="prin">
     <div class="pr reveal"><span class="k">01</span><h3>La seguridad no depende del modelo</h3><p>Los controles críticos van en código fijo, al lado del modelo, para que un prompt ingenioso no pueda saltárselos.</p></div>
     <div class="pr reveal"><span class="k">02</span><h3>Evaluar antes de confiar</h3><p>Casos de prueba ficticios con jueces de aprobado o suspenso, repetidos para medir la consistencia antes de publicar cualquier cambio.</p></div>
@@ -251,19 +199,19 @@
 
 <!-- ============================================================ SKILLS -->
 <section id="skills"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">04 · Habilidades</span><h2>Lo que sé hacer hoy</h2></div>
+  <div class="head"><div><span class="eyebrow">03 · Habilidades</span><h2>Lo que sé hacer hoy</h2></div>
     <p class="lead" style="max-width:46ch;font-size:16px">Clasificado con honestidad: lo que puedo hacer desde el primer día y hacia dónde voy.</p></div>
   <div class="skills">
     <div class="sk reveal l3">
       <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Hecho y publicado</div>
       <p>Usado en proyectos que funcionan de principio a fin.</p>
       <ul>
-        <li>Orquestación de varios agentes <small>Ari</small></li>
+        <li>Orquestación de varios agentes</li>
         <li>Ingeniería de prompts y prompts de sistema <small>todos</small></li>
-        <li>Claude, Groq y modelos locales (Ollama) <small>Ari · tutores</small></li>
-        <li>Seguridad en LLM: capas de control y defensa contra inyección <small>Ari</small></li>
+        <li>Claude, Groq y modelos locales (Ollama) <small>tutores</small></li>
+        <li>Seguridad en LLM: capas de control y defensa contra inyección</li>
         <li>Python · FastAPI · SQLite · PostgreSQL <small>todos</small></li>
-        <li>Bots de Telegram, voz a texto y texto a voz <small>tutores · Ari</small></li>
+        <li>Bots de Telegram, voz a texto y texto a voz <small>tutores</small></li>
         <li>Venta consultiva y descubrimiento de clientes <small>20+ años</small></li>
       </ul>
     </div>
@@ -271,8 +219,8 @@
       <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Conocimiento práctico</div>
       <p>Ya lo he usado y sigo profundizando.</p>
       <ul>
-        <li>Evaluación de LLM (casos de prueba, jueces con LLM) <small>Ari</small></li>
-        <li>Caché de prompts y control del coste en tokens <small>Ari · tutor v2</small></li>
+        <li>Evaluación de LLM (casos de prueba, jueces con LLM)</li>
+        <li>Caché de prompts y control del coste en tokens <small>tutor v2</small></li>
         <li>Android: Kotlin y Jetpack Compose <small>3 apps</small></li>
         <li>Docker · GitHub Actions CI/CD <small>tutor v2 · iskralabs</small></li>
         <li>Backtesting y pruebas walk-forward <small>Aurum Pulse</small></li>
@@ -296,7 +244,7 @@
 
 <!-- ============================================================ RESUME -->
 <section id="resume"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">05 · Currículum</span><h2>Experiencia</h2></div>
+  <div class="head"><div><span class="eyebrow">04 · Currículum</span><h2>Experiencia</h2></div>
     <a class="btn" href="/cv.pdf" download="Fernando_Mesia_Martin_CV_2026_EN.pdf">Descargar CV completo (PDF)</a></div>
   <div class="cv">
     <div class="reveal">
@@ -330,7 +278,7 @@
 <section id="contact"><div class="wrap">
   <div class="contact">
     <div class="reveal">
-      <span class="eyebrow">06 · Contacto</span>
+      <span class="eyebrow">05 · Contacto</span>
       <h2 style="margin-top:14px">Trabajemos juntos</h2>
       <p class="lead" style="margin-top:16px">Busco puestos en remoto donde la IA se encuentra con los clientes. También acepto proyectos freelance de automatización con IA y de due diligence.</p>
       <div class="roles">

@@ -27,7 +27,7 @@
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top">fernando<b>.</b>mesía</a>
   <div class="links">
-    <a href="#flagship">Studija slučaja</a><a href="#projects">Projekti</a><a href="#how">Kako radim</a><a href="#skills">Veštine</a><a href="#resume">Biografija</a>
+    <a href="#projects">Projekti</a><a href="#how">Kako radim</a><a href="#skills">Veštine</a><a href="#resume">Biografija</a>
   </div>
   <div class="navr"><a class="lang" href="/" hreflang="en" lang="en" title="English version">English</a><a class="lang" href="/es/" hreflang="es" lang="es" title="Versión en español">Español</a><a class="navcta" href="#contact">Kontakt</a></div>
 </div></nav>
@@ -40,7 +40,7 @@
   <h1>Pravim <em>pouzdane</em> AI agente i pomažem kompanijama da ih stave u upotrebu.</h1>
   <p class="lead">Projektujem LLM aplikacije sa više agenata, sa ugrađenom bezbednošću, proverom i evaluacijom, od backenda do Android aplikacije. Pre toga sam više od 20 godina prodavao tehnologiju i usluge stvarnim kompanijama. Radim na španskom, engleskom i francuskom.</p>
   <div class="ctas">
-    <a class="btn gold" href="#flagship">Pogledajte glavni projekat →</a>
+    <a class="btn gold" href="#projects">Pogledajte projekte →</a>
     <a class="btn" href="/cv.pdf" download="Fernando_Mesia_Martin_CV_2026_EN.pdf">Preuzmi CV (EN)</a>
     <a class="btn" href="https://github.com/redstock369" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -48,53 +48,15 @@
   </div>
   <div class="facts reveal">
     <div class="fact"><div class="n">10+</div><div class="l">AI i automatizacionih projekata</div></div>
-    <div class="fact"><div class="n">12</div><div class="l">specijalizovanih agenata u jednom sistemu za koučing</div></div>
     <div class="fact"><div class="n">20+ god.</div><div class="l">B2B prodaje i rada sa klijentima</div></div>
     <div class="fact"><div class="n">3</div><div class="l">radna jezika: ES · EN · FR</div></div>
   </div>
 </header>
 
-<!-- ============================================================ FLAGSHIP -->
-<section id="flagship"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">01 · Glavna studija slučaja</span><h2>Ari — AI kouč sa više agenata</h2></div></div>
-  <div class="flag">
-    <div class="story reveal">
-      <p>Ari je usluga koučinga koju vodi tim AI agenata. Osoba razgovara sa jednim koučem po imenu <b>Eco</b>. Iza njega, interni panel specijalizovanih agenata analizira slučaj, dogovara plan i daje mu smernice pre i tokom svake sesije.</p>
-      <p>Počeo je kao program od 28 dana za menjanje štetnih navika, a izrastao je u <b>Ari Coach</b>, kouča bez vremenskog ograničenja koji radi u sezonama od četiri nedelje. Osoba bira oblast (odnosi, karakter, navike, smisao ili emocije), a Eco u svakoj sesiji prenosi jednu ideju, bez propovedanja.</p>
-      <p>Teži deo nije bio naterati model da priča, već učiniti sistem <b>bezbednim po dizajnu</b>. Prepoznavanje rizika radi u sloju koji model ne može da isključi. Svaka odlazna poruka prolazi kroz determinističke provere, a dva nezavisna agenta-recenzenta je proveravaju kad god je rizik povišen. Sve što agenti „nauče“ čeka odobrenje čoveka.</p>
-      <div class="kpis">
-        <div class="kpi"><b>241</b><span>automatizovanih testova</span></div>
-        <div class="kpi"><b>12</b><span>slučajeva za evaluaciju</span></div>
-        <div class="kpi"><b>3</b><span>kanala: veb, Telegram, glas</span></div>
-      </div>
-      <div class="chips">
-        <span class="chip">Claude API</span><span class="chip">Orkestracija više agenata</span><span class="chip">Keširanje promptova</span><span class="chip">Odbrana od prompt injection napada</span><span class="chip">LLM evaluacije</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Telegram bot</span><span class="chip">Govor (STT/TTS)</span><span class="chip">Kotlin · Android</span><span class="chip">Netlify</span>
-      </div>
-      <div class="ctas" style="margin-top:26px">
-        <a class="btn gold" href="https://redstock369.github.io/ari-coach-demo/?lang=en" target="_blank" rel="noopener">Otvori demo (EN)</a>
-        <a class="btn" href="/ari-3d/?lang=en">Agenti na delu u 3D (EN)</a>
-        <a class="btn" href="#contact">Prikaz koda na zahtev</a>
-      </div>
-      <p class="note">Status: funkcionalni prototip. Testovi i evaluacije rade nad simuliranim modelom; sledeći korak je evaluacija sa pravim modelom. Kod je u privatnom repozitorijumu i rado ću vam ga pokazati.</p>
-    </div>
-
-    <div class="diagram reveal" aria-label="Kako poruka prolazi kroz Ari">
-      <div class="t">Kako jedna poruka prolazi kroz sistem</div>
-      <div class="step"><div class="ico">01</div><div><h4>Odbrana na ulazu</h4><p>Uklanja skrivene Unicode znakove i lažne interne oznake, i označava pokušaje da se prepišu instrukcije agenata.</p></div></div>
-      <div class="step safe"><div class="ico">!</div><div><h4>Sloj bezbednosti: obrasci + klasifikator</h4><p>Nezavisan od modela kouča. Signal krize preskače razgovor i prikazuje lokalne linije za pomoć.</p></div></div>
-      <div class="step brain"><div class="ico">◇</div><div><h4>Interni panel daje smernice kouču</h4><p>Agenti čitaju slučaj u dva kruga i dele signale na zajedničkoj tabli.</p>
-        <div class="agents"><span>Monitor</span><span>Funkcionalni analitičar</span><span>Istorija</span><span>Vrednosti</span><span>Rizik</span><span>Strateg</span><span>Arhivar</span></div></div></div>
-      <div class="step"><div class="ico">E</div><div><h4>Eco, kouč</h4><p>Prvo sluša, zatim prenosi jednu ideju uz primer i mali izazov. Stabilni kontekst se kešira da bi se smanjio trošak.</p></div></div>
-      <div class="step safe"><div class="ico">2×</div><div><h4>Pravila + dvostruka provera</h4><p>Determinističke provere svakog odgovora. Kada je rizik povišen, dva nezavisna recenzenta moraju da ga odobre; u suprotnom se odgovor prepravlja ili zamenjuje bezbednom porukom.</p></div></div>
-      <div class="step out"><div class="ico">→</div><div><h4>Odgovor, beleške i dosije</h4><p>Arhivar ažurira mapu slučaja, svaka nedelja se zatvara ocenom, a ljudski supervizori vide svako upozorenje.</p></div></div>
-    </div>
-  </div>
-</div></section>
-
 <!-- ============================================================ PROJECTS -->
 <section id="projects"><div class="wrap">
   <div class="head">
-    <div><span class="eyebrow">02 · Projekti</span><h2>Izabrani radovi</h2></div>
+    <div><span class="eyebrow">01 · Projekti</span><h2>Izabrani radovi</h2></div>
     <div class="filters" role="group" aria-label="Filtriraj projekte">
       <button class="on" data-f="all">Sve</button>
       <button data-f="agents">Agenti i LLM aplikacije</button>
@@ -133,20 +95,6 @@
       </ul>
       <div class="chips"><span class="chip">Groq</span><span class="chip">Ollama</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span></div>
       <div class="go"><span class="gh">Na GitHubu</span></div>
-    </article>
-
-    <article class="card reveal" data-c="mobile agents">
-      <div class="top"><span class="cat">Android · Geolokacija</span><span class="badge proto">Prototip</span></div>
-      <h3>Ari Guardian — prateća aplikacija</h3>
-      <p>Izvorna Android aplikacija uz Ari kouča koja pomaže ljudima da izbegnu mesta koja pokreću stare navike.</p>
-      <ul>
-        <li>Pronalazi obližnje barove, kladionice i slična mesta preko OpenStreetMap-a, besplatno i bez API ključa</li>
-        <li>Geofencing sa upozorenjem posle 5 minuta zadržavanja, sročenim kao podrška kouča</li>
-        <li>Razgovara sa Ecom i zadržava proveru kriznih poruka na samom uređaju</li>
-        <li>Oflajn 3D „lični svet“ koji odražava stvarni napredak korisnika</li>
-      </ul>
-      <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Geofencing</span><span class="chip">Three.js</span></div>
-      <div class="go"><span class="na">Privatni kod · demo na zahtev</span></div>
     </article>
 
     <article class="card reveal" data-c="data">
@@ -240,7 +188,7 @@
 
 <!-- ============================================================ HOW I BUILD -->
 <section id="how"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">03 · Kako radim</span><h2>Četiri pravila od kojih ne odstupam</h2></div></div>
+  <div class="head"><div><span class="eyebrow">02 · Kako radim</span><h2>Četiri pravila od kojih ne odstupam</h2></div></div>
   <div class="prin">
     <div class="pr reveal"><span class="k">01</span><h3>Bezbednost ne zavisi od modela</h3><p>Ključne provere rade u determinističkom kodu pored LLM-a, tako da ih ni vešto napisan prompt ne može zaobići.</p></div>
     <div class="pr reveal"><span class="k">02</span><h3>Prvo evaluacija, pa poverenje</h3><p>Izmišljeni test slučajevi sa ocenom prošao/pao i ponovljenim pokretanjima radi doslednosti, pre puštanja bilo koje izmene.</p></div>
@@ -251,19 +199,19 @@
 
 <!-- ============================================================ SKILLS -->
 <section id="skills"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">04 · Veštine</span><h2>Šta danas umem</h2></div>
+  <div class="head"><div><span class="eyebrow">03 · Veštine</span><h2>Šta danas umem</h2></div>
     <p class="lead" style="max-width:46ch;font-size:16px">Iskreno rangirano, da znate šta mogu od prvog dana, a šta tek razvijam.</p></div>
   <div class="skills">
     <div class="sk reveal l3">
       <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Napravljeno i isporučeno</div>
       <p>Korišćeno u projektima koji rade od početka do kraja.</p>
       <ul>
-        <li>Orkestracija više agenata <small>Ari</small></li>
+        <li>Orkestracija više agenata</li>
         <li>Prompt inženjering i sistemski promptovi <small>svi</small></li>
-        <li>Claude, Groq i lokalni LLM-ovi (Ollama) <small>Ari · tutori</small></li>
-        <li>Bezbednost LLM-a: zaštitni slojevi, odbrana od injection napada <small>Ari</small></li>
+        <li>Claude, Groq i lokalni LLM-ovi (Ollama) <small>tutori</small></li>
+        <li>Bezbednost LLM-a: zaštitni slojevi, odbrana od injection napada</li>
         <li>Python · FastAPI · SQLite · PostgreSQL <small>svi</small></li>
-        <li>Telegram botovi, govor u tekst i tekst u govor <small>tutori · Ari</small></li>
+        <li>Telegram botovi, govor u tekst i tekst u govor <small>tutori</small></li>
         <li>Prodaja rešenja i analiza potreba klijenata <small>20+ god.</small></li>
       </ul>
     </div>
@@ -271,8 +219,8 @@
       <div class="lvl"><span class="bar"><i></i><i></i><i></i></span>Radno znanje</div>
       <p>Radio sam sa tim, i dalje produbljujem.</p>
       <ul>
-        <li>Evaluacija LLM-a (test slučajevi, LLM sudije) <small>Ari</small></li>
-        <li>Keširanje promptova i kontrola troška tokena <small>Ari · tutor v2</small></li>
+        <li>Evaluacija LLM-a (test slučajevi, LLM sudije)</li>
+        <li>Keširanje promptova i kontrola troška tokena <small>tutor v2</small></li>
         <li>Android: Kotlin i Jetpack Compose <small>3 aplikacije</small></li>
         <li>Docker · GitHub Actions CI/CD <small>tutor v2 · iskralabs</small></li>
         <li>Backtesting i walk-forward testiranje <small>Aurum Pulse</small></li>
@@ -296,7 +244,7 @@
 
 <!-- ============================================================ RESUME -->
 <section id="resume"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">05 · Biografija</span><h2>Iskustvo</h2></div>
+  <div class="head"><div><span class="eyebrow">04 · Biografija</span><h2>Iskustvo</h2></div>
     <a class="btn" href="/cv.pdf" download="Fernando_Mesia_Martin_CV_2026_EN.pdf">Preuzmi ceo CV (PDF, EN)</a></div>
   <div class="cv">
     <div class="reveal">
@@ -330,7 +278,7 @@
 <section id="contact"><div class="wrap">
   <div class="contact">
     <div class="reveal">
-      <span class="eyebrow">06 · Kontakt</span>
+      <span class="eyebrow">05 · Kontakt</span>
       <h2 style="margin-top:14px">Sarađujmo</h2>
       <p class="lead" style="margin-top:16px">Tražim posao na daljinu tamo gde se AI susreće sa klijentima. Dostupan sam i za frilens projekte AI automatizacije i due diligence analize.</p>
       <div class="roles">
